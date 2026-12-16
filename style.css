@@ -40,7 +40,13 @@ img {
   border-width: 10px;
   border-style: solid;
   border-radius: 10px;
+  max-width: 50%;
+}
+
+.product-image {
+  width: 180px;
   max-width: 100%;
+  height: auto;
 }
 
 /* paragraph style */
@@ -51,11 +57,5 @@ p {
    padding: 5px;
   margin: 16px;
 }
-div {
-width: 240px;
-padding: 20px;
-border: 2px solid #164e63;
-margin: 12px;
-box-sizing: content-box;
-}
+
 

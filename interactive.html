@@ -3,10 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character interaction — pending</title>
+  <title>Cosmetic sales page</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <h1>Character Activity/Mission Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
-</body>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="eyebrow"> Gigi's search and Signup form</p>
+      <h1>On this page you can search for Gigi's products included in the story page.</h1>
+      <p> Gigi's is eager to bring her products to you, we have a product selection visit our story page for descriptions.</p>
+    </header>
+    <main>
+      <section class="card" aria-labelledby="finder-title">
+        <h2 id="finder-title">Search by activity title</h2>
+        <form id="search-form">
+          <label for="search-input">Title contains</label>
+          <input id="search-input" type="search" autocomplete="off" aria-describedby="search-help" />
+          <button type="submit">Search</button>
+        </form>
+        <a href="story.html">Back to Story page</a>
+        <br>
+        <a href="index.html">Back to Main page</a>
+        <p id="search-help">All products display here when search bar is empty.</p>
+        <p id="result-status" aria-live="polite"></p>
+        <ul id="activity-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>All activities, products, characters, names and locations are for classroom purposes only.</p>
+    </footer>
+  </body>
 </html>
