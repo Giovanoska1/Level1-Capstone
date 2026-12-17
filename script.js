@@ -69,3 +69,11 @@ function handleSearchSubmit(event) {
 
 searchForm.addEventListener("submit", handleSearchSubmit);
 renderActivities(activities);
+
+const mainCta = document.getElementById("main-cta");
+console.log(mainCta);
+
+mainCta.addEventListener("click", greetMessage);
+function greetMessage() {
+  alert("Buy an eye shadow");
+}
