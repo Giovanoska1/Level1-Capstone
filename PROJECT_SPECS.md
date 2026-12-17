@@ -5,4 +5,4 @@
 * Intended visitor and problem/interest: People interested in the cosmetic industry that want to learn and buy new novelty products.
 * User story (“As a ..., I want ..., so that ...”):  As a cosmetics fan I would want a signup form to receive cosmetics tips newsletters.
 * MVP — the smallest useful version: ?
-* What I will postpone/exclude:  I do not know yet
+* What I will postpone/exclude:  Developing teh form full and telling the visitor the form was submitted or not.

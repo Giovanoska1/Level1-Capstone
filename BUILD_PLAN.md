@@ -1,7 +1,7 @@
 | Order | Planned small result                                                             | What I will check before moving on |
 | ----- | -------------------------------------------------------------------------------- | ---------------------------------- |
-| 1     | Three-page content/structure and credits; shared paths                           | TODO                               |
-| 2     | Shared readable layout and navigation                                            | TODO                               |
+| 1     | Three-page content/structure and credits; shared paths                           | 3 pages created and linked         |
+| 2     | Shared readable layout and navigation                                            | 3 pages has their own navigation   |
 | 3     | Three consistent records and pure normalized title search                        | TODO                               |
 | 4     | Safe reusable renderer, count, initial all-three display                         | TODO                               |
 | 5     | Nickname/query form submit, JavaScript validation, normal/invalid paths          | TODO                               |
@@ -10,7 +10,7 @@
 
 * One scope risk: TODO
 * A smaller fallback that preserves the useful core: TODO
-* One feature I will postpone: TODO
+* One feature I will postpone:  message that form was submitted
 
 ## Trace the planned valid path
 
